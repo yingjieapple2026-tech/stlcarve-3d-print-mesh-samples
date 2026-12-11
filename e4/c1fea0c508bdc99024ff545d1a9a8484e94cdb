@@ -1,0 +1,21 @@
+LICENSE
+  s_311ae315e72bf0::t_a0919027b9f96f 1-21
+README.md
+  s_311ae315e72bf0::t_e14dbd21c07a15 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e4c1fea0c508bdc99024ff545d1a9a8484e94cdb",
+  "prompts": {},
+  "sessions": {
+    "s_311ae315e72bf0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26457-4caa-7632-b06f-88699f19eb00",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yingjieapple2026-tech <353674210+yingjieapple2026-tech@users.noreply.github.com>"
+    }
+  }
+}
